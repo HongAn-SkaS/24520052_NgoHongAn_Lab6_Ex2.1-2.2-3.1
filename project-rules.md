@@ -36,3 +36,8 @@
 ## AI usage
 - AI writes drafts; humans own architecture, security and verification
 - Every AI failure goes into AI_AUDIT.md with the 4-part post-mortem
+
+## Tool contract decisions
+- Audit tools return isError:true whenever findings exist (defect detection), plus structuredContent with the findings
+- Operational failures (bad path, unreadable dir) return isError:true with text only; the process never crashes
+- Tools read only inside MCP_ALLOWED_ROOT; secrets are masked in every output
