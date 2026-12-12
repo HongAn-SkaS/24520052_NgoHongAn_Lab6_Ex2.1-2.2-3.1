@@ -1,0 +1,41 @@
+{
+  "name": "24520052_ngohongan_lab6_ex2.1-2.2-3.1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HongAn-SkaS/24520052_NgoHongAn_Lab6_Ex2.1-2.2-3.1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/HongAn-SkaS/24520052_NgoHongAn_Lab6_Ex2.1-2.2-3.1/issues"
+  },
+  "homepage": "https://github.com/HongAn-SkaS/24520052_NgoHongAn_Lab6_Ex2.1-2.2-3.1#readme",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
