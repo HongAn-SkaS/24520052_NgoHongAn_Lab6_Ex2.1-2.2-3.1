@@ -5,10 +5,11 @@
   "main": "index.js",
   "scripts": {
     "test": "vitest run",
-    "build": "tsc",
     "dev": "tsx src/index.ts",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "e2e": "playwright test",
+    "agent": "tsx --env-file=.env agent/run.ts"
   },
   "repository": {
     "type": "git",
@@ -23,11 +24,15 @@
   },
   "homepage": "https://github.com/HongAn-SkaS/24520052_NgoHongAn_Lab6_Ex2.1-2.2-3.1#readme",
   "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.120",
+    "@ai-sdk/mcp": "^2.0.115",
     "@modelcontextprotocol/server": "^2.5.0",
+    "ai": "^7.1.5",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.0",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "tsx": "^4.23.15",

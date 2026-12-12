@@ -1,4 +1,4 @@
-﻿{
+{
   "compilerOptions": {
     "target": "ES2022",
     "module": "NodeNext",
@@ -8,8 +8,8 @@
     "noImplicitOverride": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "outDir": "dist",
-    "rootDir": "."
+    "noEmit": true,
+    "types": ["node"]
   },
-  "include": ["src", "agent", "tests"]
+  "include": ["src", "agent", "tests", "vitest.config.ts", "playwright.config.ts"]
 }
