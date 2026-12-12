@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8" /><title>Good feed card</title></head>
+  <body>
+    <main>
+      <h1>Evidence feed</h1>
+      <button type="button" id="like" aria-pressed="false">Like</button>
+      <button type="button" aria-label="Share"><svg width="16" height="16" aria-hidden="true"></svg></button>
+      <span id="n">0</span>
+      <script>
+        const b = document.getElementById("like");
+        b.addEventListener("click", () => {
+          const on = b.getAttribute("aria-pressed") !== "true";
+          b.setAttribute("aria-pressed", String(on));
+          document.getElementById("n").textContent = on ? "1" : "0";
+        });
+      </script>
+    </main>
+  </body>
+</html>
