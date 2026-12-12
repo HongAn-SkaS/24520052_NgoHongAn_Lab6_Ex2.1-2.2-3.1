@@ -2,6 +2,8 @@ import { ToolLoopAgent, isStepCount, type LanguageModel, type ToolSet } from "ai
 
 /** Hard ceiling on loop iterations (rubric: stopWhen: isStepCount(15)). */
 export const MAX_STEPS = 15;
+/** Tools that change files. They must never run without a human. */
+export const MUTATING_TOOLS = ["propose_a11y_patch"] as const;
 
 export const QA_INSTRUCTIONS = [
   "You are a web QA agent. Audit the project for leaked secrets and WCAG 2.2 AA problems.",
@@ -16,5 +18,6 @@ export function createQaAgent(model: LanguageModel, tools: ToolSet) {
     instructions: QA_INSTRUCTIONS,
     tools,
     stopWhen: isStepCount(MAX_STEPS),
+    toolApproval: { propose_a11y_patch: "user-approval" },
   });
 }
